@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PerysDev/eurodoc-edge",
+  "title": "EuroDoc Edge \u2014 EU/UK Compliance, Procurement, GEO & Bluetooth SIG MCP",
+  "description": "46-tool Streamable HTTP MCP server for EU TED tenders, UK CBAM 2027, EU Data Act Ch. VI, UK DMCC SI 2026/1275, MCP tool-poisoning security, Bluetooth SIG 6.x hardware radar, GEO AI-readiness, and ISO 20022 CAMT.053/MT940/XRechnung/ZUGFeRD validation.",
+  "repository": {
+    "url": "https://github.com/PerysDev/live-compliance-hardware-radar",
+    "source": "github"
+  },
+  "version": "0.7.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://eurodoc-camt053-api.perysdev.workers.dev/mcp"
+    }
+  ]
+}
