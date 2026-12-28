@@ -1,0 +1,77 @@
+{
+  "name": "EU TED Vertical Tenders (Only-New) -> Slack Alert",
+  "nodes": [
+    {
+      "name": "Daily 08:00 UTC",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Run EU TED Apify Actor (Only-New)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/perys_dev~eu-ted-vertical-procurement-monitor/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"cpvCodes\":[\"48000000\",\"72000000\"],\"buyerCountries\":[\"DEU\",\"FRA\"],\"daysBack\":7,\"maxNotices\":25,\"onlyNew\":true,\"stateStoreName\":\"eu-ted-n8n-state\"}"
+      }
+    },
+    {
+      "name": "Post New Tender to Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        300
+      ],
+      "parameters": {
+        "channel": "#eu-tenders",
+        "text": "New EU TED Tender [{{$json.buyer_country}}]: *{{$json.title}}*\nBuyer: {{$json.buyer_name}} | Deadline: {{$json.deadline}}\nLink: {{$json.ted_url}}"
+      }
+    }
+  ],
+  "connections": {
+    "Daily 08:00 UTC": {
+      "main": [
+        [
+          {
+            "node": "Run EU TED Apify Actor (Only-New)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run EU TED Apify Actor (Only-New)": {
+      "main": [
+        [
+          {
+            "node": "Post New Tender to Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
