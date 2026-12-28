@@ -1,0 +1,33 @@
+name: Daily Live Compliance & Hardware Radar Refresh
+
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install HTTP Client
+        run: pip install --no-cache-dir "httpx>=0.27.0,<1.0.0"
+      - name: Fetch Live Feeds & Rebuild README / JSON / RSS
+        run: python3 scripts/update_feeds.py
+      - name: Commit Fresh Daily Snapshot
+        run: |
+          git config user.name "perys-radar-bot[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md feed.xml data/latest.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(radar): daily live snapshot $(date -u +%Y-%m-%d)"
+          git push
