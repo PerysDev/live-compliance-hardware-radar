@@ -120,22 +120,23 @@ def fetch_eu_ted() -> list[dict[str, Any]]:
 
 def fetch_safety_gate() -> list[dict[str, Any]]:
     try:
+        hdrs = {"User-Agent": "PerysLabsLiveRadar/0.1 (public CC0 weekly report reader)"}
         r = httpx.get(
-            "https://ec.europa.eu/safety-gate-alerts/public/api/weeklyReport/list",
+            "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/en",
             timeout=20.0,
+            headers=hdrs,
         )
         if r.status_code != 200:
             return []
-        reports = r.json()
-        if not isinstance(reports, list) or not reports:
+        list_root = ET.fromstring(r.text)
+        report_url = ""
+        for item in list_root.findall(".//URL") + list_root.findall(".//url") + list_root.findall(".//link"):
+            if item.text and item.text.strip().startswith("http"):
+                report_url = item.text.strip()
+                break
+        if not report_url:
             return []
-        ref = reports[0].get("webReportReference") or reports[0].get("reference")
-        if not ref:
-            return []
-        r_xml = httpx.get(
-            f"https://ec.europa.eu/safety-gate-alerts/public/api/weeklyReport/xml/{ref}",
-            timeout=25.0,
-        )
+        r_xml = httpx.get(report_url, timeout=25.0, headers=hdrs)
         if r_xml.status_code != 200:
             return []
         root = ET.fromstring(r_xml.text)
@@ -271,6 +272,12 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 {sg_rows}
 
 *Filter by your brands/SKUs automatically every week: [**Run EU Safety Gate Monitor on Apify Store**](https://apify.com/perys_dev/eu-safety-gate-product-alert-monitor)*
+
+---
+
+## Ready-to-Import n8n Workflows
+
+Download free zero-duplicate (`onlyNew: true`) n8n JSON blueprints in [`templates/n8n/`](templates/n8n/README.md): EU TED → Slack, EU Safety Gate → Email/Webhook, and GEO AI-Bot Regression Alerts.
 
 ---
 
