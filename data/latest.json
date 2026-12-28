@@ -1,0 +1,152 @@
+{
+  "updated_at": "2026-12-28T14:31:54+00:00",
+  "bluetooth_sig": [
+    {
+      "listing_id": 356618,
+      "publish_date": "2026-12-15",
+      "company": "Sony Group Corporation",
+      "product": "WHSD-2",
+      "model": "WHSD-2",
+      "url": "https://qualification.bluetooth.com/ListingDetails/356618"
+    },
+    {
+      "listing_id": 342885,
+      "publish_date": "2026-12-14",
+      "company": "Sony Group Corporation",
+      "product": "AsahiA17",
+      "model": "XQ-EC54",
+      "url": "https://qualification.bluetooth.com/ListingDetails/342885"
+    },
+    {
+      "listing_id": 356881,
+      "publish_date": "2026-12-09",
+      "company": "Sony Group Corporation",
+      "product": "Voice Remote Control",
+      "model": "RMF-TX491J",
+      "url": "https://qualification.bluetooth.com/ListingDetails/356881"
+    },
+    {
+      "listing_id": 338526,
+      "publish_date": "2026-12-07",
+      "company": "Apple Inc.",
+      "product": "OS Host_6.3_2026",
+      "model": "OS Host_6.3_2026",
+      "url": "https://qualification.bluetooth.com/ListingDetails/338526"
+    },
+    {
+      "listing_id": 351984,
+      "publish_date": "2026-11-17",
+      "company": "Nordic Semiconductor ASA",
+      "product": "SoftDevice Controller subset for nRF54LS05A/B",
+      "model": "nRF54LS05 SDC subset",
+      "url": "https://qualification.bluetooth.com/ListingDetails/351984"
+    },
+    {
+      "listing_id": 351266,
+      "publish_date": "2026-10-19",
+      "company": "Espressif Systems (Shanghai) Co., Ltd.",
+      "product": "ESP Bluetooth Dual-Mode Controller (Bluetooth 6.3)",
+      "model": "ESP32-E22",
+      "url": "https://qualification.bluetooth.com/ListingDetails/351266"
+    },
+    {
+      "listing_id": 323785,
+      "publish_date": "2026-10-10",
+      "company": "Apple Inc.",
+      "product": "MT7932_BT6.0_AOA_AOD",
+      "model": "A3454",
+      "url": "https://qualification.bluetooth.com/ListingDetails/323785"
+    },
+    {
+      "listing_id": 349992,
+      "publish_date": "2026-09-30",
+      "company": "Nordic Semiconductor ASA",
+      "product": "54Lxx controller with full feature set",
+      "model": "nRF54Lxx with CS and CTE",
+      "url": "https://qualification.bluetooth.com/ListingDetails/349992"
+    }
+  ],
+  "eu_ted": [
+    {
+      "publication_number": "864501-2026",
+      "date": "2026-12-14",
+      "country": "SWE",
+      "buyer": "Eskilstuna kommun",
+      "title": "Sweden – Computer equipment and supplies – Klienter-och kringutrustning",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864501-2026"
+    },
+    {
+      "publication_number": "864530-2026",
+      "date": "2026-12-14",
+      "country": "HRV",
+      "buyer": "HEP d.d.",
+      "title": "Croatia – Software package and information systems – Unapređenje programskog rješenja za praćenje performansi ",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864530-2026"
+    },
+    {
+      "publication_number": "864542-2026",
+      "date": "2026-12-14",
+      "country": "POL",
+      "buyer": "Narodowy Fundusz Zdrowia",
+      "title": "Poland – Software package and information systems – Zakup licencji i Serwisu oprogramowania Fidelis",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864542-2026"
+    },
+    {
+      "publication_number": "864543-2026",
+      "date": "2026-12-14",
+      "country": "POL",
+      "buyer": "\"EC1 Łódź - Miasto Kultury\" w Łodzi",
+      "title": "Poland – Electronic equipment – Dostawa sprzętu do Centrum Nauki i Techniki EC1 w Łodzi",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864543-2026"
+    },
+    {
+      "publication_number": "864593-2026",
+      "date": "2026-12-14",
+      "country": "NOR",
+      "buyer": "Lund kommune",
+      "title": "Norway – IT services: consulting, software development, Internet and support – Performance management Lund mun",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864593-2026"
+    },
+    {
+      "publication_number": "864626-2026",
+      "date": "2026-12-14",
+      "country": "DEU",
+      "buyer": "Medizinischer Dienst Baden-Württemberg",
+      "title": "Germany – Sales, marketing and business intelligence software package – ERP Lösung- Los BI",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864626-2026"
+    },
+    {
+      "publication_number": "864652-2026",
+      "date": "2026-12-14",
+      "country": "POL",
+      "buyer": "Gmina Kamienica Polska",
+      "title": "Poland – IT services: consulting, software development, Internet and support – Cyfrowe rozwiązania dla Gminy K",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864652-2026"
+    },
+    {
+      "publication_number": "864656-2026",
+      "date": "2026-12-14",
+      "country": "DEU",
+      "buyer": "Abwasserzweckverband Donnsberggruppe",
+      "title": "Germany – Electrical installation work – Ertüchtigung / Erweiterung Kläranlage, Elektrotechnik",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864656-2026"
+    },
+    {
+      "publication_number": "864769-2026",
+      "date": "2026-12-14",
+      "country": "ITA",
+      "buyer": "ASPES SPA",
+      "title": "Italy – Document creation software package – Procedura aperta affidamento triennale rinnovabile della fornitur",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864769-2026"
+    },
+    {
+      "publication_number": "864772-2026",
+      "date": "2026-12-14",
+      "country": "GRC",
+      "buyer": "ΔΗΜΟΣ ΔΙΟΝΥΣΟΥ",
+      "title": "Greece – Illuminated traffic signs – Δράσεις για τον ψηφιακό μετασχηματισμό του Δήμου Διονύσου",
+      "url": "https://ted.europa.eu/en/notice/-/detail/864772-2026"
+    }
+  ],
+  "eu_safety_gate": []
+}
