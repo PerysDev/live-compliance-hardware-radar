@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:31:54+00:00",
+  "updated_at": "2026-12-28T20:56:39+00:00",
   "bluetooth_sig": [
     {
       "listing_id": 356618,
@@ -148,5 +148,106 @@
       "url": "https://ted.europa.eu/en/notice/-/detail/864772-2026"
     }
   ],
-  "eu_safety_gate": []
+  "eu_safety_gate": [
+    {
+      "case_number": "SR/03886/26",
+      "date": "21-12-2026",
+      "country": "France",
+      "category": "Chemical products",
+      "product": "Mothballs",
+      "brand": "Unknown",
+      "risk": "Chemical",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119196"
+    },
+    {
+      "case_number": "SR/03892/26",
+      "date": "21-12-2026",
+      "country": "Austria",
+      "category": "Protective equipment",
+      "product": "Protective earmuffs",
+      "brand": "Unknown",
+      "risk": "Damage to hearing",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119528"
+    },
+    {
+      "case_number": "SR/03814/26",
+      "date": "16-12-2026",
+      "country": "Malta",
+      "category": "Decorative articles",
+      "product": "Decorative eclair",
+      "brand": "Beautiful Windmill",
+      "risk": "Choking, Injuries",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119552"
+    },
+    {
+      "case_number": "SR/03856/26",
+      "date": "18-12-2026",
+      "country": "Austria",
+      "category": "Protective equipment",
+      "product": "Safety harness",
+      "brand": "Unknown",
+      "risk": "Injuries",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119659"
+    },
+    {
+      "case_number": "SR/03922/26",
+      "date": "21-12-2026",
+      "country": "France",
+      "category": "Motor vehicles",
+      "product": "Motorcycle",
+      "brand": "BMW Motorrad",
+      "risk": "Fire",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119760"
+    },
+    {
+      "case_number": "SR/03898/26",
+      "date": "28-12-2026",
+      "country": "Germany",
+      "category": "Toys",
+      "product": "Fancy-dress costume",
+      "brand": "AYBUY",
+      "risk": "Strangulation",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119795"
+    },
+    {
+      "case_number": "SR/03893/26",
+      "date": "21-12-2026",
+      "country": "Austria",
+      "category": "Protective equipment",
+      "product": "Protective earmuffs",
+      "brand": "JITIFAZH",
+      "risk": "Damage to hearing",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119827"
+    },
+    {
+      "case_number": "SR/03818/26",
+      "date": "17-12-2026",
+      "country": "Italy",
+      "category": "Cosmetics",
+      "product": "Perfume",
+      "brand": "Paco Rabanne",
+      "risk": "Chemical",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119877"
+    },
+    {
+      "case_number": "SR/03878/26",
+      "date": "18-12-2026",
+      "country": "Germany",
+      "category": "Chemical products",
+      "product": "Windshield washer fluid",
+      "brand": "DTP-Soft",
+      "risk": "Chemical",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119881"
+    },
+    {
+      "case_number": "SR/03880/26",
+      "date": "18-12-2026",
+      "country": "Norway",
+      "category": "Hobby/sports equipment",
+      "product": "Pencil case",
+      "brand": "Unknown",
+      "risk": "Chemical",
+      "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119884"
+    }
+  ]
 }
