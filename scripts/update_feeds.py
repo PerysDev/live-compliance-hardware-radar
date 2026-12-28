@@ -90,14 +90,12 @@ def fetch_eu_ted() -> list[dict[str, Any]]:
         if not pub:
             continue
         title_raw = n.get("notice-title")
-        title = ""
         if isinstance(title_raw, dict):
             val = title_raw.get("eng") or title_raw.get("deu") or next(iter(title_raw.values()), "")
             title = val[0] if isinstance(val, list) and val else str(val)
         else:
             title = str(title_raw or "")
         buyer_raw = n.get("buyer-name")
-        buyer = ""
         if isinstance(buyer_raw, dict):
             val = next(iter(buyer_raw.values()), "")
             buyer = val[0] if isinstance(val, list) and val else str(val)
@@ -164,8 +162,7 @@ def fetch_safety_gate() -> list[dict[str, Any]]:
 
 
 def md_escape(text: str) -> str:
-    return str(text or "").replace("|", "\|").replace("
-", " ").strip()
+    return " ".join(str(text or "").replace("|", "/").split())
 
 
 def build_rss(bt: list[dict[str, Any]], ted: list[dict[str, Any]], sg: list[dict[str, Any]], now_iso: str) -> str:
@@ -189,23 +186,14 @@ def build_rss(bt: list[dict[str, Any]], ted: list[dict[str, Any]], sg: list[dict
             f"<description>Case {escape(row['case_number'])} | Category: {escape(row['category'])}</description></item>"
         )
     return (
-        '<?xml version="1.0" encoding="UTF-8"?>
-'
-        '<rss version="2.0"><channel>
-'
-        "  <title>Live Compliance &amp; Hardware Radar — PerysLabs</title>
-"
-        "  <link>https://eurodoc-camt053-api.perysdev.workers.dev/actors</link>
-"
-        "  <description>Daily automated feed of Bluetooth SIG qualifications, EU TED tenders, and EU Safety Gate recalls.</description>
-"
-        f"  <lastBuildDate>{escape(now_iso)}</lastBuildDate>
-"
-        + "
-".join(items_xml)
-        + "
-</channel></rss>
-"
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0"><channel>\n'
+        "  <title>Live Compliance &amp; Hardware Radar — PerysLabs</title>\n"
+        "  <link>https://eurodoc-camt053-api.perysdev.workers.dev/actors</link>\n"
+        "  <description>Daily automated feed of Bluetooth SIG qualifications, EU TED tenders, and EU Safety Gate recalls.</description>\n"
+        f"  <lastBuildDate>{escape(now_iso)}</lastBuildDate>\n"
+        + "\n".join(items_xml)
+        + "\n</channel></rss>\n"
     )
 
 
@@ -221,20 +209,17 @@ def main() -> None:
     )
     (ROOT / "feed.xml").write_text(build_rss(bt, ted, sg, now_iso), encoding="utf-8")
 
-    bt_rows = "
-".join(
+    bt_rows = "\n".join(
         f"| `{r['publish_date']}` | {md_escape(r['company'])} | [{md_escape(r['product'])}]({r['url']}) | `{md_escape(r['model'])}` |"
         for r in bt
     ) or "| — | Temporarily unavailable | — | — |"
 
-    ted_rows = "
-".join(
+    ted_rows = "\n".join(
         f"| `{r['date']}` | `{md_escape(r['country'])}` | [{md_escape(r['publication_number'])}]({r['url']}) | {md_escape(r['buyer'])} | {md_escape(r['title'])} |"
         for r in ted
     ) or "| — | — | — | Temporarily unavailable | — |"
 
-    sg_rows = "
-".join(
+    sg_rows = "\n".join(
         f"| `{md_escape(r['date'])}` | [{md_escape(r['case_number'])}]({r['url']}) | {md_escape(r['country'])} | {md_escape(r['brand'])} — {md_escape(r['product'])} | {md_escape(r['risk'])} |"
         for r in sg
     ) or "| — | — | — | Temporarily unavailable | — |"
