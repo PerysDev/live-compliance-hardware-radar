@@ -1,0 +1,83 @@
+{
+  "name": "EU Safety Gate Weekly Recalls (Only-New) -> Compliance Alert",
+  "nodes": [
+    {
+      "name": "Friday 15:00 UTC",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                5
+              ],
+              "triggerAtHour": 15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Run Safety Gate Apify Actor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/perys_dev~eu-safety-gate-product-alert-monitor/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"weeksBack\":2,\"maxAlerts\":25,\"categories\":[\"Toys\",\"Cosmetics\",\"Electrical appliances\"],\"onlyNew\":true,\"stateStoreName\":\"safety-gate-n8n-state\"}"
+      }
+    },
+    {
+      "name": "Send Webhook / Email",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.COMPLIANCE_WEBHOOK_URL}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"case_number\":\"{{$json.case_number}}\",\"brand\":\"{{$json.brand}}\",\"product\":\"{{$json.product}}\",\"risk\":\"{{$json.risk_level}}\",\"url\":\"{{$json.alert_url}}\"}"
+      }
+    }
+  ],
+  "connections": {
+    "Friday 15:00 UTC": {
+      "main": [
+        [
+          {
+            "node": "Run Safety Gate Apify Actor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Safety Gate Apify Actor": {
+      "main": [
+        [
+          {
+            "node": "Send Webhook / Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
