@@ -1,0 +1,80 @@
+{
+  "name": "Weekly GEO AI-Crawler Regression Alert (GPTBot/ClaudeBot/llms.txt)",
+  "nodes": [
+    {
+      "name": "Monday 09:00 UTC",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Run GEO Readiness Apify Actor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        300
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/perys_dev~site-geo-seo-metadata-extractor/run-sync-get-dataset-items?token={{$env.APIFY_TOKEN}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"startUrls\":[\"https://example.com\"],\"maxPages\":10,\"scoreReadiness\":true,\"onlyChanges\":true,\"stateStoreName\":\"geo-n8n-state\"}"
+      }
+    },
+    {
+      "name": "Alert on Score Drop",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        300
+      ],
+      "parameters": {
+        "channel": "#seo-alerts",
+        "text": "GEO AI-Readiness Change on {{$json.url}}: Score={{$json.agent_readiness_score}} (delta {{$json.score_delta}}), llms.txt={{$json.llms_txt_present}}"
+      }
+    }
+  ],
+  "connections": {
+    "Monday 09:00 UTC": {
+      "main": [
+        [
+          {
+            "node": "Run GEO Readiness Apify Actor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run GEO Readiness Apify Actor": {
+      "main": [
+        [
+          {
+            "node": "Alert on Score Drop",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
