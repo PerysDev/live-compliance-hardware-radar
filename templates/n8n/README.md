@@ -8,4 +8,4 @@ Import any JSON file below into n8n (**Workflows -> Import from File**):
 4. [uk-cbam-50k-threshold-alert.json](uk-cbam-50k-threshold-alert.json) - Weekly UK CBAM 2027 screening with rolling 12-month + forward 30-day £50k registration test and Carbon Price Relief.
 5. [eu-battery-passport-batch-check.json](eu-battery-passport-batch-check.json) - EU Battery Passport Day-1 validator (Regulation 2023/1542 Art. 77, Feb 18, 2027) separating Day-1 blockers from deferred 2028+ rules.
 
-Need instant alerts without self-hosting n8n? Try [@PerysRadarBot](https://t.me/PerysRadarBot?start=web) on Telegram or connect our 48-tool MCP server at https://eurodoc-camt053-api.perysdev.workers.dev/mcp.
+Need instant alerts without self-hosting n8n? Try [@PerysRadarBot](https://t.me/PerysRadarBot?start=web) on Telegram or connect our 48-tool MCP server at https://tools.peryslabs.com/mcp.
