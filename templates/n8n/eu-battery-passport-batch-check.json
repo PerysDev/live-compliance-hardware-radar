@@ -1,0 +1,75 @@
+{
+  "name": "EU Battery Passport Day-1 Validator (Feb 18, 2027)",
+  "nodes": [
+    {
+      "parameters": {},
+      "name": "Manual or ERP Webhook Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://eurodoc-camt053-api.perysdev.workers.dev/v1/eu/battery-passport/validate",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"unique_battery_id\": \"urn:gs1:01:09506000134352:21:SN20270001\", \"economic_operator_id\": \"DE123456789\", \"manufacturing_place\": \"Munich, DE\", \"manufacturing_date\": \"2027-01-15\", \"battery_category\": \"industrial\", \"battery_chemistry\": \"LFP\", \"rated_capacity_kwh\": 12.5, \"nominal_voltage_v\": 48, \"battery_weight_kg\": 110, \"expected_lifetime_cycles\": 6000, \"eidas_seal_ready\": false}"
+      },
+      "name": "Validate Battery Passport Day-1",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ .status }}",
+              "operation": "notEqual",
+              "value2": "READY_FOR_FEB_2027"
+            }
+          ]
+        }
+      },
+      "name": "If Day-1 Blockers Found",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        740,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Manual or ERP Webhook Trigger": {
+      "main": [
+        [
+          {
+            "node": "Validate Battery Passport Day-1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate Battery Passport Day-1": {
+      "main": [
+        [
+          {
+            "node": "If Day-1 Blockers Found",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
