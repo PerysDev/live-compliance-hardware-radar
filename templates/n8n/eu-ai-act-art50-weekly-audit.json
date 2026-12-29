@@ -1,0 +1,87 @@
+{
+  "name": "EU AI Act Art. 50 & Art. 53 Weekly Website Audit (tools.peryslabs.com)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1
+            }
+          ]
+        }
+      },
+      "name": "Weekly Monday Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://tools.peryslabs.com/v1/eu/ai-act/audit",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ url: 'https://example.com/' }) }}"
+      },
+      "name": "Audit EU AI Act Art. 50 & TDMRep",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json.readiness_score }}",
+              "operation": "smaller",
+              "value2": 85
+            }
+          ]
+        }
+      },
+      "name": "Score Below 85?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        760,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Weekly Monday Trigger": {
+      "main": [
+        [
+          {
+            "node": "Audit EU AI Act Art. 50 & TDMRep",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Audit EU AI Act Art. 50 & TDMRep": {
+      "main": [
+        [
+          {
+            "node": "Score Below 85?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

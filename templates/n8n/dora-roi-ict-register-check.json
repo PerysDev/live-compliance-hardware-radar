@@ -1,0 +1,81 @@
+{
+  "name": "EU DORA Register of Information (RoI) Pre-Submission Validator (tools.peryslabs.com)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "dora-roi-check",
+        "responseMode": "lastNode"
+      },
+      "name": "Webhook (RoI JSON Payload)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://tools.peryslabs.com/v1/eu/dora/roi/validate",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}"
+      },
+      "name": "Validate DORA RoI (LEI mod-97, S01-S19, B_05.02)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "={{ $json.esa_roi_ready }}",
+              "value2": false
+            }
+          ]
+        }
+      },
+      "name": "ESA Blockers Found?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        760,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook (RoI JSON Payload)": {
+      "main": [
+        [
+          {
+            "node": "Validate DORA RoI (LEI mod-97, S01-S19, B_05.02)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate DORA RoI (LEI mod-97, S01-S19, B_05.02)": {
+      "main": [
+        [
+          {
+            "node": "ESA Blockers Found?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

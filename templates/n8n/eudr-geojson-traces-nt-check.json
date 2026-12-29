@@ -1,0 +1,81 @@
+{
+  "name": "EUDR GeoJSON TRACES NT Pre-Upload Validator (tools.peryslabs.com)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "eudr-validate",
+        "responseMode": "lastNode"
+      },
+      "name": "Webhook (GeoJSON Upload)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://tools.peryslabs.com/v1/eu/eudr/validate",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ commodity_hs_code: $json.commodity_hs_code || '18010000', geojson: $json.geojson || $json }) }}"
+      },
+      "name": "Validate EUDR GeoJSON (4-ha & TRACES NT)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "={{ $json.traces_nt_ready }}",
+              "value2": false
+            }
+          ]
+        }
+      },
+      "name": "Blockers Found?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        760,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook (GeoJSON Upload)": {
+      "main": [
+        [
+          {
+            "node": "Validate EUDR GeoJSON (4-ha & TRACES NT)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate EUDR GeoJSON (4-ha & TRACES NT)": {
+      "main": [
+        [
+          {
+            "node": "Blockers Found?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
