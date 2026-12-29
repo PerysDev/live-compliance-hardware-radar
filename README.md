@@ -1,8 +1,8 @@
 # Live Compliance & Hardware Radar (Auto-Updated Daily)
 
-> **Last autonomous refresh:** `2026-12-29T13:17:05+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://eurodoc-camt053-api.perysdev.workers.dev/mcp`
+> **Last autonomous refresh:** `2026-12-29T14:38:44+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://tools.peryslabs.com/mcp`
 
-A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG hardware qualifications (Bluetooth 6.x)**, **European Union TED public procurement tenders**, and **EU Safety Gate dangerous product recalls** — powered by **PerysLabs** ([Apify Store](https://apify.com/perys_dev) & [EuroDoc Edge](https://eurodoc-camt053-api.perysdev.workers.dev/actors)).
+A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG hardware qualifications (Bluetooth 6.x)**, **European Union TED public procurement tenders**, and **EU Safety Gate dangerous product recalls** — powered by **PerysLabs** ([Apify Store](https://apify.com/perys_dev) & [EuroDoc Edge](https://tools.peryslabs.com/actors)).
 
 ---
 
@@ -10,12 +10,12 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 
 | Tool / Actor | Best For | Instant Access |
 | --- | --- | --- |
-| **EU TED Tender Monitor** | Custom CPV codes (`48000000` IT, `31400000` batteries, `09331200` solar), ISO-3 countries, CSV/Excel & `$0` unchanged `onlyNew` | [**Run on Apify Store**](https://apify.com/perys_dev/eu-ted-vertical-procurement-monitor) · [Live Search](https://eurodoc-camt053-api.perysdev.workers.dev/diff) |
-| **EU Safety Gate Recall Monitor** | Weekly brand/category recall alerts with `onlyNew` deduplication & n8n/Slack webhooks | [**Run on Apify Store**](https://apify.com/perys_dev/eu-safety-gate-product-alert-monitor) · [RSS Feed](https://eurodoc-camt053-api.perysdev.workers.dev/feeds/safety-gate.xml) |
-| **GEO & AI Agent-Readiness Auditor** | Bulk 0–100 AI-search audit (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `/llms.txt`, JSON-LD) | [**Run on Apify Store**](https://apify.com/perys_dev/site-geo-seo-metadata-extractor) · [Try Live](https://eurodoc-camt053-api.perysdev.workers.dev/readiness) |
-| **Bluetooth SIG Qualification Radar** | Live search of `qualification.bluetooth.com` for Bluetooth 6.x chips, wearables & OEM leaks | [**Try Live Edge App**](https://eurodoc-camt053-api.perysdev.workers.dev/bluetooth-sig) · MCP `search_bluetooth_sig_qualifications` |
-| **UK CBAM 2027 & EU Battery Passport** | Dual £50k threshold (rolling 12m + forward 30d), Carbon Price Relief & Reg. 2023/1542 Art. 77 Day-1 validator (Feb 18, 2027) | [**UK CBAM Checker**](https://eurodoc-camt053-api.perysdev.workers.dev/uk-cbam) · [**Battery Passport**](https://eurodoc-camt053-api.perysdev.workers.dev/battery-passport) |
-| **EU Data Act, UK DMCC & Telegram Bot** | Cloud egress fee ban (Jan 12, 2027), UK subscription traps & instant Telegram alerts/exports (@PerysRadarBot) | [**Open Hub**](https://eurodoc-camt053-api.perysdev.workers.dev/actors) · [**@PerysRadarBot**](https://t.me/PerysRadarBot?start=web) |
+| **EU TED Tender Monitor** | Custom CPV codes (`48000000` IT, `31400000` batteries, `09331200` solar), ISO-3 countries, CSV/Excel & `$0` unchanged `onlyNew` | [**Run on Apify Store**](https://apify.com/perys_dev/eu-ted-vertical-procurement-monitor) · [Live Search](https://tools.peryslabs.com/diff) |
+| **EU Safety Gate Recall Monitor** | Weekly brand/category recall alerts with `onlyNew` deduplication & n8n/Slack webhooks | [**Run on Apify Store**](https://apify.com/perys_dev/eu-safety-gate-product-alert-monitor) · [RSS Feed](https://tools.peryslabs.com/feeds/safety-gate.xml) |
+| **GEO & AI Agent-Readiness Auditor** | Bulk 0–100 AI-search audit (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `/llms.txt`, JSON-LD) | [**Run on Apify Store**](https://apify.com/perys_dev/site-geo-seo-metadata-extractor) · [Try Live](https://tools.peryslabs.com/readiness) |
+| **Bluetooth SIG Qualification Radar** | Live search of `qualification.bluetooth.com` for Bluetooth 6.x chips, wearables & OEM leaks | [**Try Live Edge App**](https://tools.peryslabs.com/bluetooth-sig) · MCP `search_bluetooth_sig_qualifications` |
+| **UK CBAM 2027 & EU Battery Passport** | Dual £50k threshold (rolling 12m + forward 30d), Carbon Price Relief & Reg. 2023/1542 Art. 77 Day-1 validator (Feb 18, 2027) | [**UK CBAM Checker**](https://tools.peryslabs.com/uk-cbam) · [**Battery Passport**](https://tools.peryslabs.com/battery-passport) |
+| **EU Data Act, UK DMCC & Telegram Bot** | Cloud egress fee ban (Jan 12, 2027), UK subscription traps & instant Telegram alerts/exports (@PerysRadarBot) | [**Open Hub**](https://tools.peryslabs.com/actors) · [**@PerysRadarBot**](https://t.me/PerysRadarBot?start=web) |
 
 ---
 
@@ -32,7 +32,7 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 | `2026-10-10` | Apple Inc. | [MT7932_BT6.0_AOA_AOD](https://qualification.bluetooth.com/ListingDetails/323785) | `A3454` |
 | `2026-09-30` | Nordic Semiconductor ASA | [54Lxx controller with full feature set](https://qualification.bluetooth.com/ListingDetails/349992) | `nRF54Lxx with CS and CTE` |
 
-*Query any semiconductor vendor or OEM live: [eurodoc-camt053-api.perysdev.workers.dev/bluetooth-sig](https://eurodoc-camt053-api.perysdev.workers.dev/bluetooth-sig)*
+*Query any semiconductor vendor or OEM live: [eurodoc-camt053-api.perysdev.workers.dev/bluetooth-sig](https://tools.peryslabs.com/bluetooth-sig)*
 
 ---
 
@@ -86,13 +86,13 @@ Download free zero-duplicate (`onlyNew: true`) n8n JSON blueprints in [`template
 {
   "mcpServers": {
     "eurodoc-edge": {
-      "url": "https://eurodoc-camt053-api.perysdev.workers.dev/mcp"
+      "url": "https://tools.peryslabs.com/mcp"
     }
   }
 }
 ```
 
-- Discovery manifest: https://eurodoc-camt053-api.perysdev.workers.dev/.well-known/mcp.json
-- OpenAPI 3.1 spec: https://eurodoc-camt053-api.perysdev.workers.dev/openapi.yaml
+- Discovery manifest: https://tools.peryslabs.com/.well-known/mcp.json
+- OpenAPI 3.1 spec: https://tools.peryslabs.com/openapi.yaml
 
 *OFAC-blocked jurisdictions receive HTTP 403 on Worker endpoints except `/v1/health`. RapidAPI is excluded.*
