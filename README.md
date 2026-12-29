@@ -1,6 +1,6 @@
 # Live Compliance & Hardware Radar (Auto-Updated Daily)
 
-> **Last autonomous refresh:** `2026-12-28T20:56:39+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (46 tools):** `https://eurodoc-camt053-api.perysdev.workers.dev/mcp`
+> **Last autonomous refresh:** `2026-12-29T13:17:05+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://eurodoc-camt053-api.perysdev.workers.dev/mcp`
 
 A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG hardware qualifications (Bluetooth 6.x)**, **European Union TED public procurement tenders**, and **EU Safety Gate dangerous product recalls** — powered by **PerysLabs** ([Apify Store](https://apify.com/perys_dev) & [EuroDoc Edge](https://eurodoc-camt053-api.perysdev.workers.dev/actors)).
 
@@ -14,7 +14,8 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 | **EU Safety Gate Recall Monitor** | Weekly brand/category recall alerts with `onlyNew` deduplication & n8n/Slack webhooks | [**Run on Apify Store**](https://apify.com/perys_dev/eu-safety-gate-product-alert-monitor) · [RSS Feed](https://eurodoc-camt053-api.perysdev.workers.dev/feeds/safety-gate.xml) |
 | **GEO & AI Agent-Readiness Auditor** | Bulk 0–100 AI-search audit (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `/llms.txt`, JSON-LD) | [**Run on Apify Store**](https://apify.com/perys_dev/site-geo-seo-metadata-extractor) · [Try Live](https://eurodoc-camt053-api.perysdev.workers.dev/readiness) |
 | **Bluetooth SIG Qualification Radar** | Live search of `qualification.bluetooth.com` for Bluetooth 6.x chips, wearables & OEM leaks | [**Try Live Edge App**](https://eurodoc-camt053-api.perysdev.workers.dev/bluetooth-sig) · MCP `search_bluetooth_sig_qualifications` |
-| **2027 Regulatory Compliance Suite** | **UK CBAM 2027 (£50k)** · **EU Data Act Ch. VI (Jan 12, 2027)** · **UK DMCC SI 2026/1275** · **MCP Sentinel** | [**Open Full Hub**](https://eurodoc-camt053-api.perysdev.workers.dev/actors) |
+| **UK CBAM 2027 & EU Battery Passport** | Dual £50k threshold (rolling 12m + forward 30d), Carbon Price Relief & Reg. 2023/1542 Art. 77 Day-1 validator (Feb 18, 2027) | [**UK CBAM Checker**](https://eurodoc-camt053-api.perysdev.workers.dev/uk-cbam) · [**Battery Passport**](https://eurodoc-camt053-api.perysdev.workers.dev/battery-passport) |
+| **EU Data Act, UK DMCC & Telegram Bot** | Cloud egress fee ban (Jan 12, 2027), UK subscription traps & instant Telegram alerts/exports (@PerysRadarBot) | [**Open Hub**](https://eurodoc-camt053-api.perysdev.workers.dev/actors) · [**@PerysRadarBot**](https://t.me/PerysRadarBot?start=web) |
 
 ---
 
@@ -39,16 +40,16 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 
 | Published | Country | Notice | Buyer | Title |
 | --- | --- | --- | --- | --- |
-| `2026-12-14` | `SWE` | [864501-2026](https://ted.europa.eu/en/notice/-/detail/864501-2026) | Eskilstuna kommun | Sweden – Computer equipment and supplies – Klienter-och kringutrustning |
-| `2026-12-14` | `HRV` | [864530-2026](https://ted.europa.eu/en/notice/-/detail/864530-2026) | HEP d.d. | Croatia – Software package and information systems – Unapređenje programskog rješenja za praćenje performansi |
-| `2026-12-14` | `POL` | [864542-2026](https://ted.europa.eu/en/notice/-/detail/864542-2026) | Narodowy Fundusz Zdrowia | Poland – Software package and information systems – Zakup licencji i Serwisu oprogramowania Fidelis |
-| `2026-12-14` | `POL` | [864543-2026](https://ted.europa.eu/en/notice/-/detail/864543-2026) | "EC1 Łódź - Miasto Kultury" w Łodzi | Poland – Electronic equipment – Dostawa sprzętu do Centrum Nauki i Techniki EC1 w Łodzi |
-| `2026-12-14` | `NOR` | [864593-2026](https://ted.europa.eu/en/notice/-/detail/864593-2026) | Lund kommune | Norway – IT services: consulting, software development, Internet and support – Performance management Lund mun |
-| `2026-12-14` | `DEU` | [864626-2026](https://ted.europa.eu/en/notice/-/detail/864626-2026) | Medizinischer Dienst Baden-Württemberg | Germany – Sales, marketing and business intelligence software package – ERP Lösung- Los BI |
-| `2026-12-14` | `POL` | [864652-2026](https://ted.europa.eu/en/notice/-/detail/864652-2026) | Gmina Kamienica Polska | Poland – IT services: consulting, software development, Internet and support – Cyfrowe rozwiązania dla Gminy K |
-| `2026-12-14` | `DEU` | [864656-2026](https://ted.europa.eu/en/notice/-/detail/864656-2026) | Abwasserzweckverband Donnsberggruppe | Germany – Electrical installation work – Ertüchtigung / Erweiterung Kläranlage, Elektrotechnik |
-| `2026-12-14` | `ITA` | [864769-2026](https://ted.europa.eu/en/notice/-/detail/864769-2026) | ASPES SPA | Italy – Document creation software package – Procedura aperta affidamento triennale rinnovabile della fornitur |
-| `2026-12-14` | `GRC` | [864772-2026](https://ted.europa.eu/en/notice/-/detail/864772-2026) | ΔΗΜΟΣ ΔΙΟΝΥΣΟΥ | Greece – Illuminated traffic signs – Δράσεις για τον ψηφιακό μετασχηματισμό του Δήμου Διονύσου |
+| `2026-12-15` | `POL` | [868285-2026](https://ted.europa.eu/en/notice/-/detail/868285-2026) | Gmina Gawłuszowice | Poland – Software package and information systems – Cyfrowy urząd w twoim domu – elektroniczna administracja b |
+| `2026-12-15` | `HRV` | [868355-2026](https://ted.europa.eu/en/notice/-/detail/868355-2026) | Središnji državni ured za središnju javnu nabavu | Croatia – Printers and plotters – USLUGA ISPISA |
+| `2026-12-15` | `CZE` | [868371-2026](https://ted.europa.eu/en/notice/-/detail/868371-2026) | Česká republika - Ministerstvo financí | Czechia – IT services: consulting, software development, Internet and support – Implementace Informačního syst |
+| `2026-12-15` | `FIN` | [868381-2026](https://ted.europa.eu/en/notice/-/detail/868381-2026) | Fintraffic Tie Oy | Finland – Computer equipment and supplies – Tienvarsiteknologian kapasiteettilaitteistot ohjelmistoineen |
+| `2026-12-15` | `DEU` | [868421-2026](https://ted.europa.eu/en/notice/-/detail/868421-2026) | Stadt Neustadt bei Coburg | Germany – Servers – ZV - Neustadt bei Coburg - Erneuerung Storage-System und Hypervisor-Server |
+| `2026-12-15` | `POL` | [868444-2026](https://ted.europa.eu/en/notice/-/detail/868444-2026) | Centralny Ośrodek Informatyki | Poland – Servers – Dostawa serwera GPU wraz montażem i instalacją, gwarancją oraz wsparciem technicznym |
+| `2026-12-15` | `PRT` | [868460-2026](https://ted.europa.eu/en/notice/-/detail/868460-2026) | Instituto de Proteção e Assistência na Doença, IP | Portugal – Networking, Internet and intranet software package – Licenciamento Software |
+| `2026-12-15` | `CHE` | [868473-2026](https://ted.europa.eu/en/notice/-/detail/868473-2026) | Wasserversorgung Küssnacht Genossenschaft (Kempter Meile AG, Engineeri | Switzerland – Water meters – Ultraschall-Wasserzähler für die Wasserversorgung Küssnacht |
+| `2026-12-15` | `POL` | [868515-2026](https://ted.europa.eu/en/notice/-/detail/868515-2026) | GMINA MANOWO | Poland – Solar photovoltaic modules – Energia dla Środowiska – demonstracyjny projekt inwestycyjny klastra ene |
+| `2026-12-15` | `HRV` | [868561-2026](https://ted.europa.eu/en/notice/-/detail/868561-2026) | OPĆINA MURTER-KORNATI | Croatia – Furnishing – Kompletno opremanje posjetiteljskog centra Amphorarium - Oprema i vizualni identitet (i |
 
 *Need all EU CPV sectors, 500+ notices/run, and zero duplicate billing? [**Run EU TED Tender Monitor on Apify Store**](https://apify.com/perys_dev/eu-ted-vertical-procurement-monitor)*
 
