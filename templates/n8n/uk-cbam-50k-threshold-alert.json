@@ -1,0 +1,83 @@
+{
+  "name": "UK CBAM 2027 \u00a350k Dual-Threshold & Carbon Relief Alert",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1
+            }
+          ]
+        }
+      },
+      "name": "Weekly Import Check",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://eurodoc-camt053-api.perysdev.workers.dev/v1/uk/cbam",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"prior_12m_in_scope_gbp\": 15000, \"forward_30d_in_scope_gbp\": 55000, \"carbon_price_gbp_per_tonne\": 50, \"shipments\": [{\"line_id\": \"IMP-2027-01\", \"commodity_code\": \"76042100\", \"origin_country\": \"CN\", \"customs_value_gbp\": 38500, \"weight_tonnes\": 12.5, \"origin_carbon_price_paid_gbp_per_tco2e\": 10}]}"
+      },
+      "name": "Screen UK CBAM 2027",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "boolean": [
+            {
+              "value1": "={{ .registration_required }}",
+              "value2": true
+            }
+          ]
+        }
+      },
+      "name": "If \u00a350k Threshold Reached",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        720,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Weekly Import Check": {
+      "main": [
+        [
+          {
+            "node": "Screen UK CBAM 2027",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Screen UK CBAM 2027": {
+      "main": [
+        [
+          {
+            "node": "If \u00a350k Threshold Reached",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
