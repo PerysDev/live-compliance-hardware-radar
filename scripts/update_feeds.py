@@ -227,7 +227,7 @@ def main() -> None:
 
     readme = f"""# Live Compliance & Hardware Radar (Auto-Updated Daily)
 
-> **Last autonomous refresh:** `{now_iso}` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (46 tools):** `https://eurodoc-camt053-api.perysdev.workers.dev/mcp`
+> **Last autonomous refresh:** `{now_iso}` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://eurodoc-camt053-api.perysdev.workers.dev/mcp`
 
 A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG hardware qualifications (Bluetooth 6.x)**, **European Union TED public procurement tenders**, and **EU Safety Gate dangerous product recalls** — powered by **PerysLabs** ([Apify Store](https://apify.com/perys_dev) & [EuroDoc Edge](https://eurodoc-camt053-api.perysdev.workers.dev/actors)).
 
@@ -241,7 +241,8 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 | **EU Safety Gate Recall Monitor** | Weekly brand/category recall alerts with `onlyNew` deduplication & n8n/Slack webhooks | [**Run on Apify Store**](https://apify.com/perys_dev/eu-safety-gate-product-alert-monitor) · [RSS Feed](https://eurodoc-camt053-api.perysdev.workers.dev/feeds/safety-gate.xml) |
 | **GEO & AI Agent-Readiness Auditor** | Bulk 0–100 AI-search audit (`GPTBot`, `ClaudeBot`, `PerplexityBot`, `/llms.txt`, JSON-LD) | [**Run on Apify Store**](https://apify.com/perys_dev/site-geo-seo-metadata-extractor) · [Try Live](https://eurodoc-camt053-api.perysdev.workers.dev/readiness) |
 | **Bluetooth SIG Qualification Radar** | Live search of `qualification.bluetooth.com` for Bluetooth 6.x chips, wearables & OEM leaks | [**Try Live Edge App**](https://eurodoc-camt053-api.perysdev.workers.dev/bluetooth-sig) · MCP `search_bluetooth_sig_qualifications` |
-| **2027 Regulatory Compliance Suite** | **UK CBAM 2027 (£50k)** · **EU Data Act Ch. VI (Jan 12, 2027)** · **UK DMCC SI 2026/1275** · **MCP Sentinel** | [**Open Full Hub**](https://eurodoc-camt053-api.perysdev.workers.dev/actors) |
+| **UK CBAM 2027 & EU Battery Passport** | Dual £50k threshold (rolling 12m + forward 30d), Carbon Price Relief & Reg. 2023/1542 Art. 77 Day-1 validator (Feb 18, 2027) | [**UK CBAM Checker**](https://eurodoc-camt053-api.perysdev.workers.dev/uk-cbam) · [**Battery Passport**](https://eurodoc-camt053-api.perysdev.workers.dev/battery-passport) |
+| **EU Data Act, UK DMCC & Telegram Bot** | Cloud egress fee ban (Jan 12, 2027), UK subscription traps & instant Telegram alerts/exports (@PerysRadarBot) | [**Open Hub**](https://eurodoc-camt053-api.perysdev.workers.dev/actors) · [**@PerysRadarBot**](https://t.me/PerysRadarBot?start=web) |
 
 ---
 
