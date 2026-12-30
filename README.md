@@ -1,6 +1,6 @@
 # Live Compliance & Hardware Radar (Auto-Updated Daily)
 
-> **Last autonomous refresh:** `2026-12-29T15:55:07+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://tools.peryslabs.com/mcp`
+> **Last autonomous refresh:** `2026-12-30T15:26:56+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://tools.peryslabs.com/mcp`
 
 A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG hardware qualifications (Bluetooth 6.x)**, **European Union TED public procurement tenders**, and **EU Safety Gate dangerous product recalls** — powered by **PerysLabs** ([Apify Store](https://apify.com/perys_dev) & [EuroDoc Edge](https://tools.peryslabs.com/actors)).
 
@@ -23,14 +23,11 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 
 | Published | Company | Qualified Product / Design | Model |
 | --- | --- | --- | --- |
-| `2026-12-15` | Sony Group Corporation | [WHSD-2](https://qualification.bluetooth.com/ListingDetails/356618) | `WHSD-2` |
-| `2026-12-14` | Sony Group Corporation | [AsahiA17](https://qualification.bluetooth.com/ListingDetails/342885) | `XQ-EC54` |
-| `2026-12-09` | Sony Group Corporation | [Voice Remote Control](https://qualification.bluetooth.com/ListingDetails/356881) | `RMF-TX491J` |
+| `2026-12-25` | Sony Group Corporation | [SONY Remote Control Unit](https://qualification.bluetooth.com/ListingDetails/337711) | `RMF-TY910E` |
 | `2026-12-07` | Apple Inc. | [OS Host_6.3_2026](https://qualification.bluetooth.com/ListingDetails/338526) | `OS Host_6.3_2026` |
 | `2026-11-17` | Nordic Semiconductor ASA | [SoftDevice Controller subset for nRF54LS05A/B](https://qualification.bluetooth.com/ListingDetails/351984) | `nRF54LS05 SDC subset` |
 | `2026-10-19` | Espressif Systems (Shanghai) Co., Ltd. | [ESP Bluetooth Dual-Mode Controller (Bluetooth 6.3)](https://qualification.bluetooth.com/ListingDetails/351266) | `ESP32-E22` |
 | `2026-10-10` | Apple Inc. | [MT7932_BT6.0_AOA_AOD](https://qualification.bluetooth.com/ListingDetails/323785) | `A3454` |
-| `2026-09-30` | Nordic Semiconductor ASA | [54Lxx controller with full feature set](https://qualification.bluetooth.com/ListingDetails/349992) | `nRF54Lxx with CS and CTE` |
 
 *Query any semiconductor vendor or OEM live: [eurodoc-camt053-api.perysdev.workers.dev/bluetooth-sig](https://tools.peryslabs.com/bluetooth-sig)*
 
@@ -40,16 +37,16 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 
 | Published | Country | Notice | Buyer | Title |
 | --- | --- | --- | --- | --- |
-| `2026-12-15` | `POL` | [868285-2026](https://ted.europa.eu/en/notice/-/detail/868285-2026) | Gmina Gawłuszowice | Poland – Software package and information systems – Cyfrowy urząd w twoim domu – elektroniczna administracja b |
-| `2026-12-15` | `HRV` | [868355-2026](https://ted.europa.eu/en/notice/-/detail/868355-2026) | Središnji državni ured za središnju javnu nabavu | Croatia – Printers and plotters – USLUGA ISPISA |
-| `2026-12-15` | `CZE` | [868371-2026](https://ted.europa.eu/en/notice/-/detail/868371-2026) | Česká republika - Ministerstvo financí | Czechia – IT services: consulting, software development, Internet and support – Implementace Informačního syst |
-| `2026-12-15` | `FIN` | [868381-2026](https://ted.europa.eu/en/notice/-/detail/868381-2026) | Fintraffic Tie Oy | Finland – Computer equipment and supplies – Tienvarsiteknologian kapasiteettilaitteistot ohjelmistoineen |
-| `2026-12-15` | `DEU` | [868421-2026](https://ted.europa.eu/en/notice/-/detail/868421-2026) | Stadt Neustadt bei Coburg | Germany – Servers – ZV - Neustadt bei Coburg - Erneuerung Storage-System und Hypervisor-Server |
-| `2026-12-15` | `POL` | [868444-2026](https://ted.europa.eu/en/notice/-/detail/868444-2026) | Centralny Ośrodek Informatyki | Poland – Servers – Dostawa serwera GPU wraz montażem i instalacją, gwarancją oraz wsparciem technicznym |
-| `2026-12-15` | `PRT` | [868460-2026](https://ted.europa.eu/en/notice/-/detail/868460-2026) | Instituto de Proteção e Assistência na Doença, IP | Portugal – Networking, Internet and intranet software package – Licenciamento Software |
-| `2026-12-15` | `CHE` | [868473-2026](https://ted.europa.eu/en/notice/-/detail/868473-2026) | Wasserversorgung Küssnacht Genossenschaft (Kempter Meile AG, Engineeri | Switzerland – Water meters – Ultraschall-Wasserzähler für die Wasserversorgung Küssnacht |
-| `2026-12-15` | `POL` | [868515-2026](https://ted.europa.eu/en/notice/-/detail/868515-2026) | GMINA MANOWO | Poland – Solar photovoltaic modules – Energia dla Środowiska – demonstracyjny projekt inwestycyjny klastra ene |
-| `2026-12-15` | `HRV` | [868561-2026](https://ted.europa.eu/en/notice/-/detail/868561-2026) | OPĆINA MURTER-KORNATI | Croatia – Furnishing – Kompletno opremanje posjetiteljskog centra Amphorarium - Oprema i vizualni identitet (i |
+| `2026-12-16` | `ESP` | [870593-2026](https://ted.europa.eu/en/notice/-/detail/870593-2026) | Entidad Pública Aragonesa de Servicios Telemáticos | Spain – License management software package – Renovación licencias herramienta de analitica de datos corporati |
+| `2026-12-16` | `POL` | [870609-2026](https://ted.europa.eu/en/notice/-/detail/870609-2026) | NARODOWY BANK POLSKI | Poland – Software supply services – Aktualizacja licencji oprogramowania Microsoft |
+| `2026-12-16` | `AUT` | [870625-2026](https://ted.europa.eu/en/notice/-/detail/870625-2026) | BMI - Sekt IV/Grp DDS/Abt 7 | Austria – Software package and information systems – Vmware |
+| `2026-12-16` | `CZE` | [870639-2026](https://ted.europa.eu/en/notice/-/detail/870639-2026) | Silnice LK a.s. | Czechia – Electronic, electromechanical and electrotechnical supplies – Instalace FVE, BSAE a dobíjecích stani |
+| `2026-12-16` | `POL` | [870667-2026](https://ted.europa.eu/en/notice/-/detail/870667-2026) | Naukowa i Akademicka Sieć Komputerowa - Państwowy Instytut Badawczy | Poland – Software package utilities – „Dostawa oprogramowania do monitorowania bezpieczeństwa wraz ze wsparcie |
+| `2026-12-16` | `DEU` | [870732-2026](https://ted.europa.eu/en/notice/-/detail/870732-2026) | Zentrale Vergabestelle im Bayerischen Landesamt für Steuern | Germany – Software package and information systems – Atlassian Lizenzen |
+| `2026-12-16` | `FIN` | [870737-2026](https://ted.europa.eu/en/notice/-/detail/870737-2026) | Liikenteenohjausyhtiö Fintraffic Oy | Finland – Surveillance and security systems and devices – Turvallisuustekniikka 2026–2030 |
+| `2026-12-16` | `CZE` | [870833-2026](https://ted.europa.eu/en/notice/-/detail/870833-2026) | Nemocnice Na Františku | Czechia – Medical information systems – Modernizace PACS |
+| `2026-12-16` | `NOR` | [870858-2026](https://ted.europa.eu/en/notice/-/detail/870858-2026) | The Brønnøysund Register Centre | Norway – Servers – Framework agreement X86 servers (NEW) |
+| `2026-12-16` | `PRT` | [870871-2026](https://ted.europa.eu/en/notice/-/detail/870871-2026) | Estrutura de Missão «Recuperar Portugal» | Portugal – Software package and information systems – CP/EMRP/7/2026 - Renovação do licenciamento Microsoft da |
 
 *Need all EU CPV sectors, 500+ notices/run, and zero duplicate billing? [**Run EU TED Tender Monitor on Apify Store**](https://apify.com/perys_dev/eu-ted-vertical-procurement-monitor)*
 

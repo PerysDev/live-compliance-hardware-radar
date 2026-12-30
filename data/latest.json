@@ -1,29 +1,13 @@
 {
-  "updated_at": "2026-12-29T15:55:07+00:00",
+  "updated_at": "2026-12-30T15:26:56+00:00",
   "bluetooth_sig": [
     {
-      "listing_id": 356618,
-      "publish_date": "2026-12-15",
+      "listing_id": 337711,
+      "publish_date": "2026-12-25",
       "company": "Sony Group Corporation",
-      "product": "WHSD-2",
-      "model": "WHSD-2",
-      "url": "https://qualification.bluetooth.com/ListingDetails/356618"
-    },
-    {
-      "listing_id": 342885,
-      "publish_date": "2026-12-14",
-      "company": "Sony Group Corporation",
-      "product": "AsahiA17",
-      "model": "XQ-EC54",
-      "url": "https://qualification.bluetooth.com/ListingDetails/342885"
-    },
-    {
-      "listing_id": 356881,
-      "publish_date": "2026-12-09",
-      "company": "Sony Group Corporation",
-      "product": "Voice Remote Control",
-      "model": "RMF-TX491J",
-      "url": "https://qualification.bluetooth.com/ListingDetails/356881"
+      "product": "SONY Remote Control Unit",
+      "model": "RMF-TY910E",
+      "url": "https://qualification.bluetooth.com/ListingDetails/337711"
     },
     {
       "listing_id": 338526,
@@ -56,96 +40,88 @@
       "product": "MT7932_BT6.0_AOA_AOD",
       "model": "A3454",
       "url": "https://qualification.bluetooth.com/ListingDetails/323785"
-    },
-    {
-      "listing_id": 349992,
-      "publish_date": "2026-09-30",
-      "company": "Nordic Semiconductor ASA",
-      "product": "54Lxx controller with full feature set",
-      "model": "nRF54Lxx with CS and CTE",
-      "url": "https://qualification.bluetooth.com/ListingDetails/349992"
     }
   ],
   "eu_ted": [
     {
-      "publication_number": "868285-2026",
-      "date": "2026-12-15",
+      "publication_number": "870593-2026",
+      "date": "2026-12-16",
+      "country": "ESP",
+      "buyer": "Entidad Pública Aragonesa de Servicios Telemáticos",
+      "title": "Spain – License management software package – Renovación licencias herramienta de analitica de datos corporati",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870593-2026"
+    },
+    {
+      "publication_number": "870609-2026",
+      "date": "2026-12-16",
       "country": "POL",
-      "buyer": "Gmina Gawłuszowice",
-      "title": "Poland – Software package and information systems – Cyfrowy urząd w twoim domu – elektroniczna administracja b",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868285-2026"
+      "buyer": "NARODOWY BANK POLSKI",
+      "title": "Poland – Software supply services – Aktualizacja licencji oprogramowania Microsoft",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870609-2026"
     },
     {
-      "publication_number": "868355-2026",
-      "date": "2026-12-15",
-      "country": "HRV",
-      "buyer": "Središnji državni ured za središnju javnu nabavu",
-      "title": "Croatia – Printers and plotters – USLUGA ISPISA",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868355-2026"
+      "publication_number": "870625-2026",
+      "date": "2026-12-16",
+      "country": "AUT",
+      "buyer": "BMI - Sekt IV/Grp DDS/Abt 7",
+      "title": "Austria – Software package and information systems – Vmware",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870625-2026"
     },
     {
-      "publication_number": "868371-2026",
-      "date": "2026-12-15",
+      "publication_number": "870639-2026",
+      "date": "2026-12-16",
       "country": "CZE",
-      "buyer": "Česká republika - Ministerstvo financí",
-      "title": "Czechia – IT services: consulting, software development, Internet and support – Implementace Informačního syst",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868371-2026"
+      "buyer": "Silnice LK a.s.",
+      "title": "Czechia – Electronic, electromechanical and electrotechnical supplies – Instalace FVE, BSAE a dobíjecích stani",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870639-2026"
     },
     {
-      "publication_number": "868381-2026",
-      "date": "2026-12-15",
-      "country": "FIN",
-      "buyer": "Fintraffic Tie Oy",
-      "title": "Finland – Computer equipment and supplies – Tienvarsiteknologian kapasiteettilaitteistot ohjelmistoineen",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868381-2026"
+      "publication_number": "870667-2026",
+      "date": "2026-12-16",
+      "country": "POL",
+      "buyer": "Naukowa i Akademicka Sieć Komputerowa - Państwowy Instytut Badawczy",
+      "title": "Poland – Software package utilities – „Dostawa oprogramowania do monitorowania bezpieczeństwa wraz ze wsparcie",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870667-2026"
     },
     {
-      "publication_number": "868421-2026",
-      "date": "2026-12-15",
+      "publication_number": "870732-2026",
+      "date": "2026-12-16",
       "country": "DEU",
-      "buyer": "Stadt Neustadt bei Coburg",
-      "title": "Germany – Servers – ZV - Neustadt bei Coburg - Erneuerung Storage-System und Hypervisor-Server",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868421-2026"
+      "buyer": "Zentrale Vergabestelle im Bayerischen Landesamt für Steuern",
+      "title": "Germany – Software package and information systems – Atlassian Lizenzen",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870732-2026"
     },
     {
-      "publication_number": "868444-2026",
-      "date": "2026-12-15",
-      "country": "POL",
-      "buyer": "Centralny Ośrodek Informatyki",
-      "title": "Poland – Servers – Dostawa serwera GPU wraz montażem i instalacją, gwarancją oraz wsparciem technicznym",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868444-2026"
+      "publication_number": "870737-2026",
+      "date": "2026-12-16",
+      "country": "FIN",
+      "buyer": "Liikenteenohjausyhtiö Fintraffic Oy",
+      "title": "Finland – Surveillance and security systems and devices – Turvallisuustekniikka 2026–2030",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870737-2026"
     },
     {
-      "publication_number": "868460-2026",
-      "date": "2026-12-15",
+      "publication_number": "870833-2026",
+      "date": "2026-12-16",
+      "country": "CZE",
+      "buyer": "Nemocnice Na Františku",
+      "title": "Czechia – Medical information systems – Modernizace PACS",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870833-2026"
+    },
+    {
+      "publication_number": "870858-2026",
+      "date": "2026-12-16",
+      "country": "NOR",
+      "buyer": "The Brønnøysund Register Centre",
+      "title": "Norway – Servers – Framework agreement X86 servers (NEW)",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870858-2026"
+    },
+    {
+      "publication_number": "870871-2026",
+      "date": "2026-12-16",
       "country": "PRT",
-      "buyer": "Instituto de Proteção e Assistência na Doença, IP",
-      "title": "Portugal – Networking, Internet and intranet software package – Licenciamento Software",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868460-2026"
-    },
-    {
-      "publication_number": "868473-2026",
-      "date": "2026-12-15",
-      "country": "CHE",
-      "buyer": "Wasserversorgung Küssnacht Genossenschaft (Kempter Meile AG, Engineeri",
-      "title": "Switzerland – Water meters – Ultraschall-Wasserzähler für die Wasserversorgung Küssnacht",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868473-2026"
-    },
-    {
-      "publication_number": "868515-2026",
-      "date": "2026-12-15",
-      "country": "POL",
-      "buyer": "GMINA MANOWO",
-      "title": "Poland – Solar photovoltaic modules – Energia dla Środowiska – demonstracyjny projekt inwestycyjny klastra ene",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868515-2026"
-    },
-    {
-      "publication_number": "868561-2026",
-      "date": "2026-12-15",
-      "country": "HRV",
-      "buyer": "OPĆINA MURTER-KORNATI",
-      "title": "Croatia – Furnishing – Kompletno opremanje posjetiteljskog centra Amphorarium - Oprema i vizualni identitet (i",
-      "url": "https://ted.europa.eu/en/notice/-/detail/868561-2026"
+      "buyer": "Estrutura de Missão «Recuperar Portugal»",
+      "title": "Portugal – Software package and information systems – CP/EMRP/7/2026 - Renovação do licenciamento Microsoft da",
+      "url": "https://ted.europa.eu/en/notice/-/detail/870871-2026"
     }
   ],
   "eu_safety_gate": [
