@@ -1,6 +1,6 @@
 # Live Compliance & Hardware Radar (Auto-Updated Daily)
 
-> **Last autonomous refresh:** `2026-12-31T15:36:56+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://tools.peryslabs.com/mcp`
+> **Last autonomous refresh:** `2027-01-01T15:58:23+00:00` · **JSON Feed:** [`data/latest.json`](data/latest.json) · **RSS:** [`feed.xml`](feed.xml) · **Streamable HTTP MCP (48 tools):** `https://tools.peryslabs.com/mcp`
 
 A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG hardware qualifications (Bluetooth 6.x)**, **European Union TED public procurement tenders**, and **EU Safety Gate dangerous product recalls** — powered by **PerysLabs** ([Apify Store](https://apify.com/perys_dev) & [EuroDoc Edge](https://tools.peryslabs.com/actors)).
 
@@ -37,16 +37,16 @@ A 100% automated daily intelligence digest tracking **pre-launch Bluetooth SIG h
 
 | Published | Country | Notice | Buyer | Title |
 | --- | --- | --- | --- | --- |
-| `2026-12-17` | `ESP` | [874939-2026](https://ted.europa.eu/en/notice/-/detail/874939-2026) | Centro de Cálculo de Álava, S.A. - Centro de Cálculo de Álava, S.A. | Spain – Software package and information systems – Suministro de licencias software de ALFRESCO |
-| `2026-12-17` | `DEU` | [874952-2026](https://ted.europa.eu/en/notice/-/detail/874952-2026) | Hamburger Energienetze GmbH | Germany – IT software package – SOC - Security Operations Center |
-| `2026-12-17` | `POL` | [874968-2026](https://ted.europa.eu/en/notice/-/detail/874968-2026) | Morski Instytut Rybacki - Państwowy Instytut Badawczy | Poland – Information systems and servers – Dostawa sprzętu komputerowego oraz akcesoriów komputerowych, w podz |
-| `2026-12-17` | `AUT` | [875001-2026](https://ted.europa.eu/en/notice/-/detail/875001-2026) | TMW | Austria – Software package and information systems – Security Software 2025 - Sophos |
-| `2026-12-17` | `BEL` | [875019-2026](https://ted.europa.eu/en/notice/-/detail/875019-2026) | CRP Les Marronniers | Belgium – Photocopiers – Fourniture et maintenance de photocopieurs multifonctions avec logiciel de gestion ce |
-| `2026-12-17` | `PRT` | [875080-2026](https://ted.europa.eu/en/notice/-/detail/875080-2026) | Estado-Maior-General das Forças Armadas (EMGFA) | Portugal – Networks – Equipamentos de comunicações para rede fixa de comunicações militares (RFCM) |
-| `2026-12-17` | `FIN` | [875082-2026](https://ted.europa.eu/en/notice/-/detail/875082-2026) | Sevas Kodit Oy | Finland – IT services: consulting, software development, Internet and support – Kiinteistötietojärjestelmän ha |
-| `2026-12-17` | `NLD` | [875084-2026](https://ted.europa.eu/en/notice/-/detail/875084-2026) | Universiteit Utrecht | Netherlands – Software package and information systems – Electronic Laboratory Notebook |
-| `2026-12-17` | `IRL` | [875122-2026](https://ted.europa.eu/en/notice/-/detail/875122-2026) | Maritime Area Regulatory Authority | Ireland – Business services: law, marketing, consulting, recruitment, printing and security – Request for Tend |
-| `2026-12-17` | `FIN` | [875178-2026](https://ted.europa.eu/en/notice/-/detail/875178-2026) | Jyväskylän kaupunki | Finland – IT services: consulting, software development, Internet and support – Tilavarausjärjestelmä |
+| `2026-12-18` | `AUT` | [880170-2026](https://ted.europa.eu/en/notice/-/detail/880170-2026) | GeoSphere Austria | Austria – Servers – HP - Server-, Storage-Systeme, Netzwerkkomponenten |
+| `2026-12-18` | `AUT` | [880237-2026](https://ted.europa.eu/en/notice/-/detail/880237-2026) | Auftraggeber ist die Wirtschaftsuniversität Wien. | Austria – Software package and information systems – Prüfungsplattform |
+| `2026-12-18` | `FIN` | [880254-2026](https://ted.europa.eu/en/notice/-/detail/880254-2026) | Verohallinto | Finland – Software package and information systems – Haavoittuvuushallintajärjestelmän hankinta |
+| `2026-12-18` | `ESP` | [880285-2026](https://ted.europa.eu/en/notice/-/detail/880285-2026) | Presidencia de la Autoridad Portuaria de Tarragona | Spain – IT services: consulting, software development, Internet and support – Implementación, operación y asis |
+| `2026-12-18` | `ROU` | [880303-2026](https://ted.europa.eu/en/notice/-/detail/880303-2026) | DISTRIBUȚIE ENERGIE ELECTRICĂ ROMANIA S.A. | Romania – Software package and information systems – Solutie pentru stocarea datelor dedicata solutiei de back |
+| `2026-12-18` | `LTU` | [880321-2026](https://ted.europa.eu/en/notice/-/detail/880321-2026) | Viešoji įstaiga CPO LT | Lithuania – Information systems and servers – Tarnybinių stočių, tinklo ir specialioji įranga (21810) |
+| `2026-12-18` | `NLD` | [880333-2026](https://ted.europa.eu/en/notice/-/detail/880333-2026) | SSC IUC DJI | Netherlands – Business and management consultancy and related services – Begeleiding en advisering van tijdsch |
+| `2026-12-18` | `POL` | [880351-2026](https://ted.europa.eu/en/notice/-/detail/880351-2026) | Powiat Bieruńsko-Lędziński | Poland – Teaching equipment – „Dostępna szkoła szansą dla każdego – modernizacja infrastruktury kształcenia za |
+| `2026-12-18` | `CZE` | [880359-2026](https://ted.europa.eu/en/notice/-/detail/880359-2026) | Regionální organizátor pražské integrované dopravy (ROPID) | Czechia – Graphic display panels – Rámcová dohoda: SOP 2027+ |
+| `2026-12-18` | `ROU` | [880384-2026](https://ted.europa.eu/en/notice/-/detail/880384-2026) | AEROPORTUL INTERNATIONAL AVRAM IANCU CLUJ RA | Romania – Access control system – Sisteme electronice de acces pasageri |
 
 *Need all EU CPV sectors, 500+ notices/run, and zero duplicate billing? [**Run EU TED Tender Monitor on Apify Store**](https://apify.com/perys_dev/eu-ted-vertical-procurement-monitor)*
 
